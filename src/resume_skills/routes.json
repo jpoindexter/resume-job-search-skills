@@ -1,0 +1,67 @@
+[
+  {
+    "name": "resume-role-targeting",
+    "summary": "Translate postings into business problems, evidence requirements, and apply/skip gates.",
+    "keywords": ["job description", "role", "requirements", "fit", "target", "apply", "posting", "qualification"]
+  },
+  {
+    "name": "resume-evidence-ledger",
+    "summary": "Separate verified claims from estimates, unknowns, and prohibited inventions.",
+    "keywords": ["evidence", "claim", "truth", "metric", "fact", "source", "master resume", "proof"]
+  },
+  {
+    "name": "resume-tailoring",
+    "summary": "Select and rewrite verified experience for one role while preserving chronology.",
+    "keywords": ["tailor", "resume", "cv", "rewrite", "customize", "keywords", "skills section", "summary"]
+  },
+  {
+    "name": "resume-impact-bullets",
+    "summary": "Turn task language into outcome-first, evidence-backed bullets.",
+    "keywords": ["bullet", "achievement", "impact", "outcome", "xyz", "hero", "accomplishment", "business value"]
+  },
+  {
+    "name": "resume-risk-framing",
+    "summary": "Clarify gaps, pivots, short tenures, translated titles, layoffs, and seniority without deception.",
+    "keywords": ["gap", "layoff", "laid off", "pivot", "career change", "short stint", "overqualified", "title", "age", "fired"]
+  },
+  {
+    "name": "resume-ats-readability",
+    "summary": "Optimize for reliable parsing, knockout questions, and a fast human scan.",
+    "keywords": ["ats", "applicant tracking", "workday", "format", "single column", "parse", "knockout", "keyword stuffing"]
+  },
+  {
+    "name": "resume-linkedin-alignment",
+    "summary": "Align LinkedIn positioning and claims with the resume while improving recruiter findability.",
+    "keywords": ["linkedin", "profile", "headline", "about", "recruiter search", "discoverability", "personal brand"]
+  },
+  {
+    "name": "resume-application-strategy",
+    "summary": "Run a focused, multi-channel application process with timing and stop rules.",
+    "keywords": ["application", "job search", "pipeline", "tracker", "networking", "outreach", "rejection", "ghosted", "hidden job market"]
+  },
+  {
+    "name": "resume-cover-letter",
+    "summary": "Draft a company-specific, evidence-grounded cover letter in iterative layers.",
+    "keywords": ["cover letter", "letter", "mission", "values", "company research"]
+  },
+  {
+    "name": "resume-interview-narratives",
+    "summary": "Prepare concise role-aligned introductions and outcome-first interview stories.",
+    "keywords": ["interview", "tell me about yourself", "story", "star", "car", "par", "hero", "behavioral"]
+  },
+  {
+    "name": "resume-compensation",
+    "summary": "Research total compensation and answer salary questions without anchoring prematurely.",
+    "keywords": ["salary", "compensation", "offer", "negotiate", "equity", "bonus", "pay band", "range"]
+  },
+  {
+    "name": "resume-employer-due-diligence",
+    "summary": "Use evidence-seeking interview questions to evaluate managers, expectations, and team risk.",
+    "keywords": ["manager", "culture", "due diligence", "red flag", "team", "offer decision", "questions to ask"]
+  },
+  {
+    "name": "resume-document-qa",
+    "summary": "Verify chronology, claims, PDF/DOCX rendering, links, page count, and file integrity.",
+    "keywords": ["pdf", "docx", "page count", "verify", "qa", "proofread", "export", "document"]
+  }
+]

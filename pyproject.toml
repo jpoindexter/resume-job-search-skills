@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resume-job-search-skills"
+version = "0.1.0"
+description = "Evidence-safe resume tailoring and job-search skill dispatcher"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Jason Poindexter" }]
+dependencies = []
+
+[project.scripts]
+resume-skills = "resume_skills.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+resume_skills = ["routes.json"]
