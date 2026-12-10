@@ -149,3 +149,9 @@ Validate every skill before publishing. CLI unit tests prove routing behavior on
 ## License
 
 MIT. Transcript content remains the property of its respective creator and is not included in this repository.
+
+## A task to try
+
+Before tailoring a résumé to a role, connect each proposed achievement to evidence and flag numbers the candidate cannot verify.
+
+Open [resume-evidence-ledger](skills/resume-evidence-ledger/SKILL.md).
